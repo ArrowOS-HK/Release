@@ -30,7 +30,7 @@ A collection of changelogs for **ArrowOS-HK**, including system updates, UI rede
 ## Credits & Special thanks to:
 
 - **aavadaakedavra (QS)** — QS Base Design & Resources.
-- - **Hirokixd (QS)** — Kotlin Implementation & Redesign.
+- **Hirokixd (QS)** — Kotlin Implementation & Redesign.
 - **rynothingspecial & Evillium** — About Phone, Sharpener UI, etc.
 - **AxionOS, NothingOS, ColorOS & OxygenOS** — Design References & Inspiration.
 

@@ -27,7 +27,7 @@ A collection of changelogs for **ArrowOS-HK**, including system updates, UI rede
 - **SettingsLib:** Redesigned switch track and thumb.
 - **Launcher3:** Refined bottom dock spacing when the search bar is hidden.
 
-## Credits & Special thanks to:
+### Credits & Special thanks to:
 
 - **aavadaakedavra (QS)** — QS Base Design & Resources.
 - **Hirokixd (QS)** — Kotlin Implementation & Redesign.

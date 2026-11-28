@@ -165,6 +165,7 @@ A collection of changelogs for **ArrowOS-HK**, including system updates, UI rede
 Special thanks to the developers and projects whose contributions, implementations, and inspirations helped shape ArrowOS-HK.
 
 - **ArrowOS** — Original ROM base.
+- **ArrowOS-T (asterixiverz)** — ROM base.
 - **CLO** — Framework and vendor-related contributions.
 - **KusumaOS** — Spoofing mechanism improvements.
 - **RisingTechOSS** — Spoofing preferences.

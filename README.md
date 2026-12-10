@@ -4,6 +4,31 @@ A collection of changelogs for **ArrowOS-HK**, including system updates, UI rede
 
 ---
 
+## December 2026
+**ArrowOS-HK — December 2026 Security Patch**  
+**Release Date:** December 10, 2026
+
+### arrow-13.1 (Regular)
+
+- Merged December 2026 Android Security Patch.
+- Added Sidebar and LMOFreeform multi-window support.
+- Added optional Dolby support (`TARGET_USE_DOLBY`).
+- Dropped ArrowOS spoofing implementation.
+- Fixed Quick Settings transition glitch when toggling Dark Mode.
+- Various improvements and fixes.
+
+### arrow-13.1_ext (Extended)
+
+- Includes all major changes from the Regular version.
+- **SystemUI:** Updated Extended Quick Settings styling and fixed blur, contrast, and tile glitches.
+- **Settings:** Redesigned About Phone UI and improved Bluetooth device list.
+- **Launcher3:** Added overview memory info, icon & grid customization, blur/opacity options, and themed icon toggle.
+- **Sharpener:** Added Sidebar settings and updated Quick Settings & theme options.
+- **RenderEngine:** Improved blur rendering with Dual-Kawase blur.
+- Various improvements and optimizations.
+
+---
+
 ## November 2026
 **ArrowOS-HK — November 2026 Security Patch**  
 **Release Date:** November 28, 2026

@@ -29,6 +29,7 @@ A collection of changelogs for **ArrowOS-HK**, including system updates, UI rede
 
 ### Credits:
 
+- **LineageOS**
 - **PenguinOS**
 - **Evolution X**
 - **Crdroid**
@@ -36,7 +37,7 @@ A collection of changelogs for **ArrowOS-HK**, including system updates, UI rede
 ---
 
 ## November 2026
-**ArrowOS-HK — November 2026 Security Patch**  
+**ArowOS-HK — November 2026 Security Patch**  
 **Release Date:** November 28, 2026
 
 ### arrow-13.1_ext (Extended)

@@ -13,8 +13,7 @@ A collection of changelogs for **ArrowOS-HK**, including system updates, UI rede
 
 ### arrow-13.1_ext (Extended)
 
-- Added Custom ROM Detection Hiding
-- Added Device Spoofing for Play Integrity Fix
+- Same as regular
 ---
 
 ## December 2026

@@ -1,7 +1,20 @@
 # ArrowOS 13.1 EXT Changelogs
 
 A collection of changelogs for **ArrowOS-HK**, including system updates, UI redesigns, new features, and improvements across different releases.
+---
+## December 2026
+**ArrowOS-HK — December 2026 Security Patch**  
+**Release Date:** December 21, 2026
 
+### arrow-13.1 (Regular)
+
+- Added Custom ROM Detection Hiding
+- Added Device Spoofing for Play Integrity Fix
+
+### arrow-13.1_ext (Extended)
+
+- Added Custom ROM Detection Hiding
+- Added Device Spoofing for Play Integrity Fix
 ---
 
 ## December 2026
